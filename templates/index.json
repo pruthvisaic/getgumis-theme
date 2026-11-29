@@ -6,13 +6,13 @@
         "point-1": {
           "type": "point",
           "settings": {
-            "text": "3 formulas"
+            "text": "Chewable, no water needed"
           }
         },
         "point-2": {
           "type": "point",
           "settings": {
-            "text": "Chewable, no water needed"
+            "text": "Shipped from Germany"
           }
         },
         "point-3": {
@@ -59,38 +59,18 @@
         "product-1": {
           "type": "product",
           "settings": {
-            "accent": "#3A5BD9",
-            "placeholder_title": "Gumis Sleep",
-            "badge": "",
-            "primary": false
-          }
-        },
-        "product-2": {
-          "type": "product",
-          "settings": {
-            "accent": "#D6246E",
-            "placeholder_title": "Gumis Glow",
+            "accent": "#12898A",
+            "placeholder_title": "getgumis Magnesium",
             "badge": "",
             "primary": true
-          }
-        },
-        "product-3": {
-          "type": "product",
-          "settings": {
-            "accent": "#E8641A",
-            "placeholder_title": "Gumis Power",
-            "badge": "",
-            "primary": false
           }
         }
       },
       "block_order": [
-        "product-1",
-        "product-2",
-        "product-3"
+        "product-1"
       ],
       "settings": {
-        "eyebrow": "The range",
+        "eyebrow": "Our gummy",
         "heading": "",
         "view_all_link": "",
         "anchor": "gumis-products",
@@ -172,8 +152,8 @@
         "step-1": {
           "type": "step",
           "settings": {
-            "title": "Choose your formula",
-            "text": "<p>Sleep, Glow or Power: pick the one that fits you.</p>"
+            "title": "Order your jar",
+            "text": "<p>Shipped from Germany, delivered in [TO COMPLETE] working days.</p>"
           }
         },
         "step-2": {
@@ -233,64 +213,64 @@
     "faq": {
       "type": "gumis-faq",
       "blocks": {
-        "question-1": {
+        "q1": {
           "type": "question",
           "settings": {
             "question": "How many gummies a day?",
-            "answer": "<p>It depends on the formula: the recommended daily dose is shown on each product page and on the jar. Don't go over it.</p>"
+            "answer": "<p>[TO COMPLETE: daily dose from the label]. The recommended daily dose is on the product page and on the jar. Don't exceed it.</p>"
           }
         },
-        "question-2": {
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "How much magnesium is in one gummy?",
+            "answer": "<p>[TO COMPLETE: mg of magnesium per gummy and per daily dose, and the magnesium form.]</p>"
+          }
+        },
+        "q3": {
           "type": "question",
           "settings": {
             "question": "Do the gummies contain sugar?",
             "answer": "<p>[TO COMPLETE: sugar per serving, any sweeteners.]</p>"
           }
         },
-        "question-3": {
+        "q4": {
           "type": "question",
           "settings": {
             "question": "Are they vegan? Do they contain allergens?",
-            "answer": "<p>[TO COMPLETE: gelatine or pectin, allergen list.] The full composition is on each product page.</p>"
+            "answer": "<p>[TO COMPLETE: pectin or gelatine, allergen list.] The full composition is on the product page.</p>"
           }
         },
-        "question-4": {
-          "type": "question",
-          "settings": {
-            "question": "Can I take several formulas at the same time?",
-            "answer": "<p>Ask your doctor or pharmacist before combining several food supplements, especially if you are taking medication.</p>"
-          }
-        },
-        "question-5": {
+        "q5": {
           "type": "question",
           "settings": {
             "question": "Are the gummies suitable for children or during pregnancy?",
-            "answer": "<p>[TO COMPLETE for each formula.] Keep out of reach of young children. If in doubt, ask a healthcare professional.</p>"
+            "answer": "<p>Keep out of reach of young children. If you are pregnant, breastfeeding or taking medication, ask your doctor before use.</p>"
           }
         },
-        "question-6": {
+        "q6": {
           "type": "question",
           "settings": {
             "question": "How long does delivery take?",
-            "answer": "<p>[TO COMPLETE: delivery times and carriers.] All the details are on the Shipping &amp; returns page.</p>"
+            "answer": "<p>We ship from Germany with [TO COMPLETE: carrier]. Delivery usually takes [TO COMPLETE] working days.</p>"
           }
         },
-        "question-7": {
+        "q7": {
           "type": "question",
           "settings": {
             "question": "Can I return my order?",
-            "answer": "<p>You have 14 days from delivery to exercise your right of withdrawal. [TO COMPLETE: conditions for opened jars, in line with your terms of sale.]</p>"
+            "answer": "<p>You have 14 days from delivery to withdraw from your purchase. [TO COMPLETE: conditions for opened jars, in line with your terms of sale.]</p>"
           }
         }
       },
       "block_order": [
-        "question-1",
-        "question-2",
-        "question-3",
-        "question-4",
-        "question-5",
-        "question-6",
-        "question-7"
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6",
+        "q7"
       ],
       "settings": {
         "eyebrow": "FAQ",
@@ -330,7 +310,7 @@
           "settings": {
             "icon": "lock",
             "title": "Secure payment",
-            "text": "Cards, Apple Pay [TO COMPLETE]"
+            "text": "Cards, PayPal, Klarna [TO COMPLETE]"
           }
         },
         "item-3": {
@@ -364,15 +344,15 @@
         "stat-1": {
           "type": "stat",
           "settings": {
-            "value": "3",
-            "label": "formulas"
+            "value": "60",
+            "label": "gummies per jar"
           }
         },
         "stat-2": {
           "type": "stat",
           "settings": {
-            "value": "60",
-            "label": "gummies per jar"
+            "value": "0",
+            "label": "big tablets to swallow"
           }
         },
         "stat-3": {
@@ -399,7 +379,7 @@
           "type": "point",
           "settings": {
             "title": "A real treat",
-            "text": "Fruity gummies instead of tasteless capsules."
+            "text": "Fruity gummies instead of tasteless tablets."
           }
         },
         "point-2": {

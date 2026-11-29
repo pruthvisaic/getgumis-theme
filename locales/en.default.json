@@ -534,7 +534,7 @@
   },
   "gumis": {
     "brand": {
-      "tagline": "Your vitamins, made tasty."
+      "tagline": "Your magnesium, made tasty."
     },
     "footer": {
       "legal_heading": "Legal",
@@ -577,25 +577,25 @@
       "to_complete": "[TO COMPLETE]"
     },
     "hero": {
-      "heading": "Your vitamins, made tasty.",
-      "subheading": "Fruity gummies you chew instead of big capsules. Three formulas: Sleep, Glow and Power.",
-      "cta_primary": "Shop the gummies",
+      "heading": "Your magnesium, made tasty.",
+      "subheading": "Fruity magnesium gummies you chew instead of big tablets. Simple, tasty, every day.",
+      "cta_primary": "Shop now",
       "cta_secondary": "Why gummies?",
-      "eyebrow": "Food supplements in gummy form",
-      "heading_html": "Your vitamins,<br>made <em>tasty.</em>"
+      "eyebrow": "Magnesium gummies",
+      "heading_html": "Your magnesium,<br>made <em>tasty.</em>"
     },
     "trio": {
-      "heading": "Choose your formula",
+      "heading": "Meet your magnesium",
       "subheading": "Pick your gummy: every jar holds {{ count }} gummies.",
       "view_all": "See all gummies"
     },
     "why": {
-      "heading": "The easy way to take your vitamins",
-      "subheading": "Supplements usually mean big capsules forgotten in a cupboard. getgumis gummies are small, chewy and nice to take, so the habit sticks.",
+      "heading": "The easy way to take your magnesium",
+      "subheading": "Supplements usually mean big tablets forgotten in a drawer. getgumis gummies are small, chewy and nice to take, so the habit sticks.",
       "col_gummies": "getgumis gummies",
-      "col_capsules": "Classic capsules",
+      "col_capsules": "Classic tablets",
       "eyebrow": "Why gummies",
-      "compare_heading": "getgumis gummies vs classic capsules",
+      "compare_heading": "getgumis gummies vs classic tablets",
       "criterion": "Criterion"
     },
     "steps": {
@@ -686,12 +686,8 @@
       "print": "Print the form"
     },
     "placeholders": {
-      "jar_sleep": "Sleep",
-      "jar_glow": "Glow",
-      "product_sleep": "Gumis Sleep",
-      "product_glow": "Gumis Glow",
-      "jar_power": "Power",
-      "product_power": "Gumis Power"
+      "jar_magnesium": "Magnesium",
+      "product_magnesium": "getgumis Magnesium"
     },
     "jar": {
       "tag": "Food supplement",
@@ -702,7 +698,7 @@
     },
     "statement": {
       "label": "getgumis at a glance",
-      "lead_html": "Vitamins you'll actually<br>want to take."
+      "lead_html": "Magnesium you'll actually<br>want to take."
     },
     "newsletter": {
       "heading": "Fresh news from getgumis",
@@ -714,11 +710,11 @@
       "current": "Current language",
       "names": {
         "en": "English",
-        "fr": "Français"
+        "de": "Deutsch"
       }
     },
     "marquee": {
-      "default": "Sleep · Glow · Power · No big capsules · No water needed · Just chew"
+      "default": "Magnesium · Made tasty · No big tablets · No water needed · Just chew"
     }
   }
 }

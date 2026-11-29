@@ -22,14 +22,14 @@
           "type": "question",
           "settings": {
             "question": "How many gummies a day?",
-            "answer": "<p>It depends on the formula: the recommended daily dose is shown on each product page and on the jar. Don't go over it.</p>"
+            "answer": "<p>[TO COMPLETE: daily dose from the label]. The recommended daily dose is on the product page and on the jar. Don't exceed it.</p>"
           }
         },
         "q2": {
           "type": "question",
           "settings": {
             "question": "When should I take them?",
-            "answer": "<p>[TO COMPLETE for each formula, e.g. Gumis Sleep: shortly before bedtime.]</p>"
+            "answer": "<p>[TO COMPLETE: e.g. in the evening, as on the label.]</p>"
           }
         },
         "q3": {
@@ -56,7 +56,7 @@
         "q6": {
           "type": "question",
           "settings": {
-            "question": "Can I take several formulas at the same time?",
+            "question": "Can I take it with other supplements or medication?",
             "answer": "<p>Ask your doctor or pharmacist before combining several food supplements, especially if you are taking medication.</p>"
           }
         },
@@ -64,7 +64,7 @@
           "type": "question",
           "settings": {
             "question": "Are the gummies suitable for children or during pregnancy?",
-            "answer": "<p>[TO COMPLETE for each formula.] Keep out of reach of young children. If in doubt, ask a healthcare professional.</p>"
+            "answer": "<p>Keep out of reach of young children. If you are pregnant, breastfeeding or taking medication, ask your doctor before use.</p>"
           }
         },
         "q8": {
