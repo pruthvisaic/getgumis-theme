@@ -25,7 +25,15 @@
     <ul class="g-grid g-grid--swipe" role="list">
       {%- for block in section.blocks -%}
         {%- assign i = forloop.index0 | modulo: 3 -%}
-        {%- assign bottle = block.settings.bottle | default: bottles[i] -%}
+        {%- liquid
+          assign bottle = block.settings.bottle
+          if bottle == blank and block.settings.product != blank
+            assign bottle = block.settings.product.metafields.custom.formula.value | downcase | strip
+          endif
+          if bottle == blank
+            assign bottle = bottles[i]
+          endif
+        -%}
         <li {{ block.shopify_attributes }}>
           {%- render 'gumis-product-card',
             product: block.settings.product,

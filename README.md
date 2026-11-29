@@ -89,6 +89,7 @@ every default text shipped in the templates, ready to paste.
 | Warnings | `custom.warnings` | Rich text | Warnings. See default text below. |
 | Accent colour | `custom.accent_color` | Color | Match the bottle: Sleep = `#3A5BD9` (blue), Glow = `#D6246E` (Berry), Power = `#E8641A` (orange). Tints the card, product image background and multi-jar block. |
 | Serving | `custom.serving` | Single line text | e.g. "2 gummies a day" [TO COMPLETE for the final formula]. |
+| Formula | `custom.formula` | Single line text | `sleep`, `glow` or `power`: picks the matching animated bottle on product cards. |
 
 Metafield values are translatable too: add the French text in Translate & Adapt.
 

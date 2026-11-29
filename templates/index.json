@@ -18,7 +18,7 @@
         "point-3": {
           "type": "point",
           "settings": {
-            "text": "Secure payment"
+            "text": "Shipped from Germany"
           }
         }
       },
@@ -272,7 +272,7 @@
           "type": "question",
           "settings": {
             "question": "How long does delivery take?",
-            "answer": "<p>[TO COMPLETE: delivery times and carriers.] All the details are on the Shipping &amp; returns page.</p>"
+            "answer": "<p>We ship from Germany with [TO COMPLETE: carrier]. Delivery usually takes [TO COMPLETE] working days. All the details are on the Shipping &amp; returns page.</p>"
           }
         },
         "question-7": {
@@ -330,7 +330,7 @@
           "settings": {
             "icon": "lock",
             "title": "Secure payment",
-            "text": "Cards, Apple Pay [TO COMPLETE]"
+            "text": "Cards, PayPal, Klarna [TO COMPLETE]"
           }
         },
         "item-3": {
