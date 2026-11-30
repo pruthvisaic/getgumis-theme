@@ -24,7 +24,7 @@
       {%- for block in section.blocks -%}
         {%- assign i = forloop.index0 | modulo: 3 -%}
         <li class="g-step g-tile--{{ tiles[i] }}" {{ block.shopify_attributes }}>
-          <span class="g-step__num" aria-hidden="true">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
+          <span class="g-step__num" aria-hidden="true">{{ forloop.index }}</span>
           <h3><span class="visually-hidden">{{ 'gumis.steps.step' | t: number: forloop.index }} : </span>{{ block.settings.title }}</h3>
           <div class="g-step__text">{{ block.settings.text }}</div>
         </li>

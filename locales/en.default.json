@@ -534,7 +534,7 @@
   },
   "gumis": {
     "brand": {
-      "tagline": "Your vitamins, made tasty."
+      "tagline": "Your vitamins, made tasty"
     },
     "footer": {
       "legal_heading": "Legal",
@@ -577,12 +577,12 @@
       "to_complete": "[TO COMPLETE]"
     },
     "hero": {
-      "heading": "Your vitamins, made tasty.",
+      "heading": "Your vitamins, made tasty",
       "subheading": "Fruity gummies you chew instead of big capsules. Three formulas: Sleep, Glow and Power.",
       "cta_primary": "Shop the gummies",
       "cta_secondary": "Why gummies?",
       "eyebrow": "Food supplements in gummy form",
-      "heading_html": "Your vitamins,<br>made <em>tasty.</em>"
+      "heading_html": "Your vitamins,<br>made <em>tasty</em>"
     },
     "trio": {
       "heading": "Choose your formula",
@@ -702,7 +702,7 @@
     },
     "statement": {
       "label": "getgumis at a glance",
-      "lead_html": "Vitamins you'll actually<br>want to take."
+      "lead_html": "Vitamins you'll actually<br>want to take"
     },
     "newsletter": {
       "heading": "Fresh news from getgumis",

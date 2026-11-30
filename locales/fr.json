@@ -546,7 +546,7 @@
   },
   "gumis": {
     "brand": {
-      "tagline": "Vos vitamines, en version gourmande."
+      "tagline": "Vos vitamines, en version gourmande"
     },
     "footer": {
       "legal_heading": "Infos légales",
@@ -589,12 +589,12 @@
       "to_complete": "[À COMPLÉTER]"
     },
     "hero": {
-      "heading": "Vos vitamines, en version gourmande.",
+      "heading": "Vos vitamines, en version gourmande",
       "subheading": "Des gummies fruités à croquer, au lieu de grosses gélules. Trois formules : Sleep, Glow et Power.",
       "cta_primary": "Découvrir les gummies",
       "cta_secondary": "Pourquoi des gummies ?",
       "eyebrow": "Compléments alimentaires en gummies",
-      "heading_html": "Vos vitamines,<br>version <em>gummies.</em>"
+      "heading_html": "Vos vitamines,<br>version <em>gummies</em>"
     },
     "trio": {
       "heading": "Choisissez votre formule",
@@ -714,7 +714,7 @@
     },
     "statement": {
       "label": "getgumis en bref",
-      "lead_html": "Des vitamines que vous<br>aurez envie de prendre."
+      "lead_html": "Des vitamines que vous<br>aurez envie de prendre"
     },
     "newsletter": {
       "heading": "Des nouvelles de getgumis",
